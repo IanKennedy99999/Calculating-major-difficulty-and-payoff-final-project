@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 def atlasMajor(major= "Computer Engineering BSE"): #need to change it so major is in a seperate table and it shares integer key with classes table
     from selenium import webdriver
     from selenium.webdriver.common.keys import Keys
